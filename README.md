@@ -88,6 +88,16 @@ Involved in every product from its first commit; all of them run in production t
 
 ---
 
+## Open Source
+
+**[PAYDAY 2 BeardLib](https://github.com/diesel-modding/PAYDAY-2-BeardLib)** — `Lua`
+- Diagnosed a load-order crash at menu initialization and proposed a fix; resolved upstream by the maintainers ([#806](https://github.com/diesel-modding/PAYDAY-2-BeardLib/issues/806))
+
+**[Blackwave](https://github.com/DavidTorres00/blackwave-pd2)** — `Lua · SuperBLT`
+- PAYDAY 2 trainer mod based on Pirate Perfection Reborn
+
+---
+
 ## Infrastructure & Deployment
 
 I design, deploy and operate my own production environment:
