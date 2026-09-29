@@ -5,113 +5,124 @@
 </p>
 
 <p align="center">
-  Python · FastAPI · React · Flutter · AI/LLM Systems
+  Python · FastAPI · Django · React · Flutter · AI/LLM Systems
+</p>
+
+<p align="center">
+  📍 Tabasco, México · Español / English · Open to remote
+</p>
+
+<p align="center">
+  <a href="https://ce.software">ce.software</a> ·
+  <a href="mailto:contacto@ce.software">contacto@ce.software</a> ·
+  <a href="https://www.linkedin.com/in/davidtorrres">LinkedIn</a> ·
+  <a href="https://x.com/deybytroide">X</a>
 </p>
 
 ---
 
 ## About Me
 
-I'm a Full-Stack Software Engineer focused on building production-grade
-software, from backend architecture and APIs to web and mobile products.
+Since 2022 I've built mobile apps and backend platforms for government, corporate and nationwide projects, owning the full cycle: architecture, implementation, deployment and maintenance.
 
-My core stack is Python, FastAPI, React, Flutter, and PostgreSQL, with
-Docker/Linux-based deployments.
+I follow an AI-native engineering workflow, using AI in every stage of development, and build AI-powered products.
 
-I also build AI-powered software and follow an AI-native engineering
-workflow, using AI throughout the development process — from planning
-and implementation to testing and shipping.
-
-I run **Cē**, my own digital engineering venture, where I build software
-products and provide engineering services for real-world businesses.
+I run **Cē**, my own digital engineering venture, where I build software products and provide engineering services for real-world businesses.
 
 ---
 
-## Engineering Focus
+## Professional Experience
 
-- Full-stack product development
-- Backend architecture & API design
-- Mobile application development
-- AI-powered applications & LLM integrations
-- RAG & AI-assisted systems
-- Agent-assisted engineering workflows
-- Production deployment & infrastructure
+### Datahome — Full-Stack & Mobile Developer · 2022 – Present
+
+Involved in every product from its first commit; all of them run in production today.
+
+**MOVI** — `Flutter · Riverpod · WebSocket · Google Maps · OpenPay · Firebase FCM`
+- Rebuilt the legacy native Android (Java/Kotlin, MVC) driver and passenger ride-hailing apps from scratch in Flutter, with a domain/data/presentation architecture
+- Real-time trip lifecycle over WebSocket, with FCM push to reach the app in background or killed state
+- Driver app: background location tracking in a dedicated isolate, route polylines, voice guidance and in-trip chat
+- Passenger app: booking, live tracking, OpenPay payments, wallet, promotions, invoicing and an Android floating trip overlay
+- Google Maps on Android and Apple Maps on iOS, with a patched vendored plugin fixing an iOS 26 rendering bug
+
+**Licencia Digital Tabasco** — `Flutter · Riverpod · Kotlin · UIKit`
+- Led the migration of native Android (Kotlin) and iOS (UIKit) apps to a single Flutter codebase
+- Government payments for license renewals, traffic fines and official procedures
+- Verifiable QR digital license, official documents and geolocation
+- Riverpod 2 architecture with secure storage and encryption of sensitive data
+
+**FEMEXPALMA 2026** — `Django · PostgreSQL · OpenPay · Flutter · Firebase FCM`
+- Django REST backend with real-time room-occupancy control
+- OpenPay integration with idempotent webhooks, MXN/USD and automatic payment confirmation
+- ERP integration (FuggerBooks) for CFDI/SAT electronic invoicing and sales sync
+- Flutter app: dynamic agenda, QR tickets, real-time attendance scanning and push notifications
+
+**Datawork Kiosco (HRMS)** — `Flutter · Provider · JWT · SQLite`
+- Payroll, employee records, vacations, travel expenses and attendance modules for Android, iOS and Web
+- Dynamic QR attendance with automatic expiration and live updates
+- Native features via MethodChannel to protect confidential documents
+
+*Proprietary products — source code not public.*
 
 ---
 
 ## Featured Projects
 
-### Cē
+**[Cē](https://ce.software)** — `FastAPI · React · TypeScript · PostgreSQL · Docker · Coolify API`
+- Company site and internal control plane for clients, plans and deployments
+- Provisions new client installations end-to-end through the Coolify API
 
-Digital engineering venture focused on building software products and
-custom systems for real-world businesses.
+**Cē POS** — `FastAPI · React · PostgreSQL · Docker`
+- Multi-branch, multi-register point of sale for retail businesses
+- Sales, inventory and cash-outs synced in real time from a central server
+- Isolated instance and database per client
 
-**Architecture:** `FastAPI · React · PostgreSQL`
+**RAG Assistant** — `FastAPI · React · PostgreSQL · Claude API`
+- Conversational analytics over real business data
+- Statistical projections and financial analysis
 
-**Focus:** `Product Engineering · AI-Native Development · Production Systems`
+**[Wave](https://github.com/DavidTorres00/wave-iOS)** — `Swift · SwiftUI · MVVM`
+- Minimalist local audio player for iOS: pick a folder and it plays
+- No library, no streaming, no ads, zero external dependencies
+
+*Cē, Cē POS and RAG Assistant are private repositories — demos available on request.*
 
 ---
 
-### Cē POS
+## Infrastructure & Deployment
 
-Multi-tenant point-of-sale platform designed for retail businesses,
-including automated client provisioning and live production deployment.
+I design, deploy and operate my own production environment:
 
-**Stack:** `FastAPI · React · PostgreSQL · Docker`
-
----
-
-### RAG Assistant
-
-AI-powered analytics platform combining conversational interaction with
-real business data, statistical projections, and financial analysis.
-
-**Stack:** `FastAPI · React · PostgreSQL · Claude API`
+- **Cloud:** DigitalOcean droplets running Linux and Docker workloads
+- **PaaS:** Self-hosted Coolify (Traefik reverse proxy), automated via its API to provision isolated client instances (database + backend + frontend)
+- **Domains & DNS:** Porkbun, wildcard DNS for per-client subdomains
+- **TLS:** Automatic HTTPS with Let's Encrypt
+- **Services:** Resend (transactional email), Cloudflare Turnstile (bot protection)
+- **Deploys:** Git-based via Coolify, Docker Compose, Nginx
 
 ---
 
 ## Core Stack
 
 **Languages**  
-Python · TypeScript · Dart · JavaScript
+Python · Dart · TypeScript · JavaScript · Kotlin · Swift
+
+**Mobile**  
+Flutter · Riverpod · Provider · Firebase FCM · Google Maps · Android · UIKit · SwiftUI
 
 **Backend**  
-FastAPI · Django · Django REST Framework · SQLAlchemy · PostgreSQL
+FastAPI · Django · Django REST Framework · SQLAlchemy · PostgreSQL · uWSGI
 
-**Frontend & Mobile**  
-React · Flutter · Vue.js
+**Frontend**  
+React · Vue.js · HTML · CSS
 
 **AI**  
-LLM APIs · RAG · AI Agents · AI-assisted development
-
-**Infrastructure**  
-Docker · Linux · Nginx · Git
+LLM APIs · RAG · AI Agents · Claude Code · GitHub Copilot
 
 **Integrations**  
-REST APIs · Webhooks · JWT · Firebase · Payment APIs · CFDI/SAT
+REST APIs · WebSocket · Webhooks · JWT · OpenPay · Firebase Admin SDK · CFDI/SAT
 
 ---
 
-## What I Build
+## Education
 
-I enjoy working on software where engineering, product development,
-and automation intersect.
-
-My experience includes:
-
-- Production mobile applications
-- Backend platforms and REST APIs
-- Multi-tenant SaaS systems
-- Payment integrations
-- Electronic invoicing and CFDI/SAT integrations
-- Real-time QR validation systems
-- AI-powered applications
-- Internal tools and business automation
-- Production deployment and infrastructure
-
----
-
-## Contact
-
-- **LinkedIn:** [linkedin.com/in/davidtorrres](https://www.linkedin.com/in/davidtorrres)
-- **X:** [@deybytroide](https://x.com/deybytroide)
+**B.Eng. in Informatics** — Tecnológico Nacional de México, Campus Región Sierra · 2020 – 2024
