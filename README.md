@@ -1,45 +1,117 @@
 <h1 align="center">David Torres</h1>
+
 <p align="center">
-<em>Fullstack & Mobile Developer · Flutter · Django</em>
+  <strong>Full-Stack Software Engineer & AI Systems Builder</strong>
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  Python · FastAPI · React · Flutter · AI/LLM Systems
 </p>
 
 ---
 
 ## About Me
 
-**Fullstack Developer** specialized in **Flutter** and **Django**, building production mobile apps and backend platforms for government, corporate, and large-scale event clients. I have hands-on experience with native app migration, payment integrations, CFDI/SAT electronic invoicing, and real-time QR validation.
+I'm a Full-Stack Software Engineer focused on building production-grade
+software, from backend architecture and APIs to web and mobile products.
 
-I also run **Cē**, my own digital engineering venture: consulting + in-house products, from architecture to production deployment. I follow an **AI-native engineering practice**, where agent-assisted development is built into my daily workflow — from planning to shipping. I integrate the **Claude API** directly into products where it delivers clear value.
+My core stack is Python, FastAPI, React, Flutter, and PostgreSQL, with
+Docker/Linux-based deployments.
+
+I also build AI-powered software and follow an AI-native engineering
+workflow, using AI throughout the development process — from planning
+and implementation to testing and shipping.
+
+I run **Cē**, my own digital engineering venture, where I build software
+products and provide engineering services for real-world businesses.
+
+---
+
+## Engineering Focus
+
+- Full-stack product development
+- Backend architecture & API design
+- Mobile application development
+- AI-powered applications & LLM integrations
+- RAG & AI-assisted systems
+- Agent-assisted engineering workflows
+- Production deployment & infrastructure
 
 ---
 
 ## Featured Projects
 
-- **Cē** — Digital engineering venture (consulting + in-house products). Public landing page + internal client/ops panel. `FastAPI · React · PostgreSQL`
-- **Cē POS** — Multi-tenant point-of-sale system for retail businesses, built under Cē. Automated client provisioning, live production deployment. `FastAPI · React · PostgreSQL`
-- **RAG Assistant Demo** — Analytics dashboard with a conversational assistant over real data: statistical decline projection, NPV/IRR investment case. `FastAPI · React · Claude API`
+### Cē
+
+Digital engineering venture focused on building software products and
+custom systems for real-world businesses.
+
+**Architecture:** `FastAPI · React · PostgreSQL`
+
+**Focus:** `Product Engineering · AI-Native Development · Production Systems`
 
 ---
 
-## Tech Stack
+### Cē POS
 
-**Mobile** — Flutter · Dart · Riverpod · Provider · Firebase Cloud Messaging · Kotlin · UIKit/Swift
-**Backend** — Django · Django REST Framework · FastAPI · SQLAlchemy · Alembic · PostgreSQL
-**Frontend** — React · Vue.js · TypeScript · TailwindCSS
-**Integrations** — OpenPay · CFDI/SAT · Firebase Admin SDK · JWT · Webhooks
-**Infra** — Docker · Nginx · uWSGI · Git · Linux
+Multi-tenant point-of-sale platform designed for retail businesses,
+including automated client provisioning and live production deployment.
+
+**Stack:** `FastAPI · React · PostgreSQL · Docker`
+
+---
+
+### RAG Assistant
+
+AI-powered analytics platform combining conversational interaction with
+real business data, statistical projections, and financial analysis.
+
+**Stack:** `FastAPI · React · PostgreSQL · Claude API`
+
+---
+
+## Core Stack
+
+**Languages**  
+Python · TypeScript · Dart · JavaScript
+
+**Backend**  
+FastAPI · Django · Django REST Framework · SQLAlchemy · PostgreSQL
+
+**Frontend & Mobile**  
+React · Flutter · Vue.js
+
+**AI**  
+LLM APIs · RAG · AI Agents · AI-assisted development
+
+**Infrastructure**  
+Docker · Linux · Nginx · Git
+
+**Integrations**  
+REST APIs · Webhooks · JWT · Firebase · Payment APIs · CFDI/SAT
+
+---
+
+## What I Build
+
+I enjoy working on software where engineering, product development,
+and automation intersect.
+
+My experience includes:
+
+- Production mobile applications
+- Backend platforms and REST APIs
+- Multi-tenant SaaS systems
+- Payment integrations
+- Electronic invoicing and CFDI/SAT integrations
+- Real-time QR validation systems
+- AI-powered applications
+- Internal tools and business automation
+- Production deployment and infrastructure
 
 ---
 
 ## Contact
 
-- **LinkedIn**: [linkedin.com/in/davidtorrres](https://www.linkedin.com/in/davidtorrres)
-- **X (Twitter)**: [@deybytroide](https://x.com/deybytroide?t=CGFKX8Bo80k521ESL7zX1Q&s=09)
+- **LinkedIn:** [linkedin.com/in/davidtorrres](https://www.linkedin.com/in/davidtorrres)
+- **X:** [@deybytroide](https://x.com/deybytroide)
