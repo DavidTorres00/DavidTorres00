@@ -27,7 +27,7 @@ Since 2022 I've built mobile apps and backend platforms for government, corporat
 
 I follow an AI-native engineering workflow, using AI in every stage of development, and build AI-powered products.
 
-I run **Cē**, my own digital engineering venture, where I build software products and provide engineering services for real-world businesses.
+I also build independent projects under **Cē**, my personal engineering brand: websites, custom systems and product prototypes.
 
 ---
 
@@ -67,14 +67,14 @@ Involved in every product from its first commit; all of them run in production t
 
 ## Featured Projects
 
-**[Cē](https://ce.software)** — `FastAPI · React · TypeScript · PostgreSQL · Docker · Coolify API`
-- Company site and internal control plane for clients, plans and deployments
-- Provisions new client installations end-to-end through the Coolify API
+**[Cē](https://ce.software)** — `FastAPI · React · TypeScript · PostgreSQL · Docker · Coolify`
+- Public site and internal panel for clients, quotes and services
+- Quote-based services: websites, custom systems, mobile apps and online payments
 
-**Cē POS** — `FastAPI · React · PostgreSQL · Docker`
+**Cē POS** *(prototype · paused)* — `FastAPI · React · PostgreSQL · Docker`
 - Multi-branch, multi-register point of sale for retail businesses
-- Sales, inventory and cash-outs synced in real time from a central server
-- Isolated instance and database per client
+- Sales, inventory, cash-outs, supplier orders and blind physical counts
+- Single-tenant design: one instance and database per business
 
 **RAG Assistant** — `FastAPI · React · PostgreSQL · Claude API`
 - Conversational analytics over real business data
@@ -84,7 +84,7 @@ Involved in every product from its first commit; all of them run in production t
 - Minimalist local audio player for iOS: pick a folder and it plays
 - No library, no streaming, no ads, zero external dependencies
 
-*Cē, Cē POS and RAG Assistant are private repositories — demos available on request.*
+*Cē, Cē POS and RAG Assistant are private repositories — walkthrough available on request.*
 
 ---
 
@@ -100,11 +100,11 @@ Involved in every product from its first commit; all of them run in production t
 
 ## Infrastructure & Deployment
 
-I design, deploy and operate my own production environment:
+I design, deploy and operate the production environment for my own projects:
 
-- **Cloud:** DigitalOcean droplets running Linux and Docker workloads
-- **PaaS:** Self-hosted Coolify (Traefik reverse proxy), automated via its API to provision isolated client instances (database + backend + frontend)
-- **Domains & DNS:** Porkbun, wildcard DNS for per-client subdomains
+- **Cloud:** DigitalOcean droplet running Linux and Docker workloads
+- **PaaS:** Self-hosted Coolify with Traefik reverse proxy
+- **Domains & DNS:** Porkbun
 - **TLS:** Automatic HTTPS with Let's Encrypt
 - **Services:** Resend (transactional email), Cloudflare Turnstile (bot protection)
 - **Deploys:** Git-based via Coolify, Docker Compose, Nginx
